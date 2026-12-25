@@ -2,10 +2,10 @@
 
 // database.php
 
-$hostname = 'yassine.mysql.database.azure.com';
-$username = 'yassine';
-$password = 'lamia123L'; // Replace with your actual password
-$database = 'messages'; // Replace with your database name
+$hostname = getenv('DB_HOST') ?: 'localhost';
+$username = getenv('DB_USER') ?: 'root';
+$password = getenv('DB_PASSWORD') ?: '';
+$database = getenv('DB_NAME') ?: 'messages';
 $port = 3306;
 
 // Create connection

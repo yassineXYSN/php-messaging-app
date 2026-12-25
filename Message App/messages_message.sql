@@ -1,6 +1,6 @@
 -- MySQL dump 10.13  Distrib 8.0.36, for Win64 (x86_64)
 --
--- Host: yassine.mysql.database.azure.com    Database: messages
+-- Host: localhost    Database: messages
 -- ------------------------------------------------------
 -- Server version	8.0.40-azure
 
